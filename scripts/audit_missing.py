@@ -166,9 +166,15 @@ def get_up_videos(mid, max_retries=3):
     return all_videos, total
 
 def is_dsv4_video(title):
-    """判断视频是否与 DSv4 灰测相关"""
+    """判断视频是否与 DSv4 灰测相关。
+    与 bilibili_extractor.py 的 validate_title 保持一致——接受 'dsv4' 关键字
+    (兼容 'DSv4GA' 等变体写法)，避免 audit 漏判此类标题。"""
     tl = title.lower()
-    return 'deepseek' in tl and ('灰' in title or '正式' in title)
+    has_ds = 'deepseek' in tl or 'ds' in tl
+    has_gray = '灰' in title
+    has_official = '正式' in title
+    has_dsv4 = 'dsv4' in tl
+    return has_ds and (has_gray or has_official or has_dsv4)
 
 def parse_failed_mids_from_log(log_path):
     """从一次审计日志中解析出被风控跳过 (获取失败，跳过) 的 UP 主 mid 列表。
