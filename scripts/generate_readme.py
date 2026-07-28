@@ -6,10 +6,23 @@
 import json, os
 from datetime import datetime, timezone, timedelta
 from collections import defaultdict
+from urllib.parse import urlparse
 
 BJT = timezone(timedelta(hours=8))
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'data')
 README_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'README.md')
+
+
+def shorten_url_text(url: str) -> str:
+    """精简 URL 显示文本，让链接列表更紧凑可读。
+    opncd/deepshare 链接只显示 share ID；其他显示域名+短路径。"""
+    if '/share/' in url:
+        return url.rsplit('/share/', 1)[-1]
+    p = urlparse(url)
+    path = p.path
+    if len(path) > 20:
+        path = path[:17] + '...'
+    return p.netloc + path
 
 
 def load_all_videos():
@@ -154,10 +167,15 @@ def format_readme(videos):
 
     lines.append(format_date_bar_chart(dict(date_count)))
     lines.append("")
-    lines.append("| 日期 | 数量 |")
-    lines.append("|------|------|")
-    for date in sorted(date_count.keys()):
-        lines.append(f"| {date} | **{date_count[date]}** |")
+    # 横排紧凑表格：每行 8 个日期，避免 16 行竖排太长
+    sorted_dates = sorted(date_count.keys())
+    for i in range(0, len(sorted_dates), 8):
+        chunk = sorted_dates[i:i+8]
+        lines.append("| " + " | ".join(chunk) + " |")
+        lines.append("|" + "|".join([":---:"] * len(chunk)) + "|")
+        lines.append("| " + " | ".join(f"**{date_count[d]}**" for d in chunk) + " |")
+        if i + 8 < len(sorted_dates):
+            lines.append("")
     lines.append("")
     lines.append("---")
     lines.append("")
@@ -212,6 +230,8 @@ def format_readme(videos):
     lines.append("")
     lines.append("> 🔗 = 含共享对话链接  📦 = 含下载链接")
     lines.append("")
+    lines.append(f"<details><summary>展开查看全部 {len(videos)} 个视频</summary>")
+    lines.append("")
     lines.append("| # | 日期 | UP主 | 标题 |")
     lines.append("|---|------|------|------|")
 
@@ -238,6 +258,8 @@ def format_readme(videos):
 
         lines.append(f"| {i} | {date_str} | [{up_name}](https://space.bilibili.com/{up_mid}) | [{prefix}{title}](https://www.bilibili.com/video/{bvid}) |")
 
+    lines.append("")
+    lines.append("</details>")
     lines.append("")
     lines.append("---")
     lines.append("")
@@ -276,14 +298,16 @@ def format_readme(videos):
             seen_share.add(url)
             up_share_groups[(up_mid, up_name)].append((url, title, pub_ts))
 
-    # 组间按链接数倒序
+    # 组间按链接数倒序，每组用 <details> 折叠
     sorted_groups = sorted(up_share_groups.items(), key=lambda x: -len(x[1]))
     for (up_mid, up_name), items in sorted_groups:
-        lines.append(f"### {up_name} ({len(items)} 条)")
+        lines.append(f"<details><summary><b>{up_name}</b> ({len(items)} 条)</summary>")
         lines.append("")
         # 组内按视频时间倒序
         for url, title, _ in sorted(items, key=lambda x: -x[2]):
-            lines.append(f"- [{url}]({url}) — 「{title}」")
+            lines.append(f"- [`{shorten_url_text(url)}`]({url}) — 「{title}」")
+        lines.append("")
+        lines.append("</details>")
         lines.append("")
 
     lines.append("---")
@@ -313,10 +337,12 @@ def format_readme(videos):
 
     sorted_dl_groups = sorted(up_dl_groups.items(), key=lambda x: -len(x[1]))
     for (up_mid, up_name), items in sorted_dl_groups:
-        lines.append(f"### {up_name} ({len(items)} 条)")
+        lines.append(f"<details><summary><b>{up_name}</b> ({len(items)} 条)</summary>")
         lines.append("")
         for url, title, _ in sorted(items, key=lambda x: -x[2]):
-            lines.append(f"- [{url}]({url}) — 「{title}」")
+            lines.append(f"- [`{shorten_url_text(url)}`]({url}) — 「{title}」")
+        lines.append("")
+        lines.append("</details>")
         lines.append("")
 
     lines.append("---")

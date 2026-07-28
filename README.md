@@ -29,24 +29,13 @@ xychart-beta
     bar [3, 1, 7, 1, 1, 4, 10, 9, 12, 32, 26, 37, 19, 3, 1, 1]
 ```
 
-| 日期 | 数量 |
-|------|------|
-| 07-07 | **3** |
-| 07-08 | **1** |
-| 07-09 | **7** |
-| 07-10 | **1** |
-| 07-11 | **1** |
-| 07-12 | **4** |
-| 07-13 | **10** |
-| 07-14 | **9** |
-| 07-15 | **12** |
-| 07-16 | **32** |
-| 07-17 | **26** |
-| 07-18 | **37** |
-| 07-19 | **19** |
-| 07-20 | **3** |
-| 07-22 | **1** |
-| 07-28 | **1** |
+| 07-07 | 07-08 | 07-09 | 07-10 | 07-11 | 07-12 | 07-13 | 07-14 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3** | **1** | **7** | **1** | **1** | **4** | **10** | **9** |
+
+| 07-15 | 07-16 | 07-17 | 07-18 | 07-19 | 07-20 | 07-22 | 07-28 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **12** | **32** | **26** | **37** | **19** | **3** | **1** | **1** |
 
 ---
 
@@ -129,6 +118,8 @@ xychart-beta horizontal
 ## 📹 完整视频列表 (按时间倒序)
 
 > 🔗 = 含共享对话链接  📦 = 含下载链接
+
+<details><summary>展开查看全部 167 个视频</summary>
 
 | # | 日期 | UP主 | 标题 |
 |---|------|------|------|
@@ -300,6 +291,8 @@ xychart-beta horizontal
 | 166 | 07-07 20:55 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | [🔗 DeepSeek V4正式版 再次测试《我的世界》](https://www.bilibili.com/video/BV1cgMb6BEEq) |
 | 167 | 07-07 01:09 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | [DeepSeek V4正式版生成的《我的世界》](https://www.bilibili.com/video/BV1ERTR6zECb) |
 
+</details>
+
 ---
 
 ## 🔧 解析工具
@@ -314,121 +307,155 @@ xychart-beta horizontal
 
 共 **65** 个（覆盖 167 个视频中的 54 个）：
 
-### kdzzzds (25 条)
+<details><summary><b>kdzzzds</b> (25 条)</summary>
 
-- [https://opncd.ai/share/D0QYZVc5](https://opncd.ai/share/D0QYZVc5) — 「dsv4灰度版 （ds自己建模） csgo 死斗模式+爆破」
-- [https://opncd.ai/share/osBL1bs6](https://opncd.ai/share/osBL1bs6) — 「dsv4灰度--（不搜素材纯自己建模）1轮出+1轮修bug的超高质量gta」
-- [https://opncd.ai/share/fhiiqugc](https://opncd.ai/share/fhiiqugc) — 「核弹之作-疑似dsv4正式版灰度-我的世界/星际拓荒 曲率方块」
-- [https://opncd.ai/share/tyfvAfHW](https://opncd.ai/share/tyfvAfHW) — 「谁敢质疑d老师的审美-疑似dsv4灰度之只用SVG图作我的世界」
-- [https://opncd.ai/share/ugOzF12y](https://opncd.ai/share/ugOzF12y) — 「疑似dsv4灰度- 我的深空，在原提示词基础上加强美术提示词看看效果（没用联网）」
-- [https://opncd.ai/share/lORSRs65](https://opncd.ai/share/lORSRs65) — 「疑似deepseek v4正式版灰度   戴森球x我的世界」
-- [https://opncd.ai/share/Zup93aAt](https://opncd.ai/share/Zup93aAt) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
-- [https://opncd.ai/share/BZ0vhYjG](https://opncd.ai/share/BZ0vhYjG) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
-- [https://opncd.ai/share/9LaxtOc0](https://opncd.ai/share/9LaxtOc0) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
-- [https://opncd.ai/share/tpjlcjRJ](https://opncd.ai/share/tpjlcjRJ) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
-- [https://opncd.ai/share/yIYfsyuU](https://opncd.ai/share/yIYfsyuU) — 「疑似dsv4灰度测试 赛车」
-- [https://opncd.ai/share/zK0IIfpe](https://opncd.ai/share/zK0IIfpe) — 「疑似dsv4灰测    孢子」
-- [https://opncd.ai/share/fnOGJyIn](https://opncd.ai/share/fnOGJyIn) — 「疑似deepseekv4正式版灰度   我的世界+无人深空（调小声音）」
-- [https://opncd.ai/share/gEcCEN3m](https://opncd.ai/share/gEcCEN3m) — 「疑似deepseekv4正式版灰测-愤怒的小鸟」
-- [https://opncd.ai/share/7OeT0kL2](https://opncd.ai/share/7OeT0kL2) — 「疑似deepseekv4正式版灰度测试 部落冲突」
-- [https://opncd.ai/share/UIM2P1Zt](https://opncd.ai/share/UIM2P1Zt) — 「疑似deepseekv4正式版灰度 -第二款拳皇」
-- [https://opncd.ai/share/8GIBaNh4](https://opncd.ai/share/8GIBaNh4) — 「疑似deepseekv4正式版灰度测试-拳皇」
-- [https://opncd.ai/share/x13ODD7j](https://opncd.ai/share/x13ODD7j) — 「疑似deepseek v4正式版灰度-我的世界地狱末地地形测试（地形为一次出）」
-- [https://opncd.ai/share/HDbtzgWg](https://opncd.ai/share/HDbtzgWg) — 「疑似deepseekv4正式版灰测-无人深空」
-- [https://opncd.ai/share/txGKtAYB](https://opncd.ai/share/txGKtAYB) — 「疑似deepseek正式版灰测-雨中冒险2」
-- [https://opncd.ai/share/KpH2tBRe](https://opncd.ai/share/KpH2tBRe) — 「疑似deepseek正式版 灰度-blender渲染城市」
-- [https://opncd.ai/share/6AWmBTvh](https://opncd.ai/share/6AWmBTvh) — 「疑似deepseekv4灰度测试-恐怖走廊」
-- [https://opncd.ai/share/GumezW7g](https://opncd.ai/share/GumezW7g) — 「疑似deepseekv4灰度-墨水塔防小游戏」
-- [https://opncd.ai/share/yc7EORJE](https://opncd.ai/share/yc7EORJE) — 「疑似deepseek-v4正式版-恐怖迷宫-一句话生成」
-- [https://opncd.ai/share/5naO0bVN](https://opncd.ai/share/5naO0bVN) — 「疑似deepseek正式版：我的世界生存模式制作」
+- [`D0QYZVc5`](https://opncd.ai/share/D0QYZVc5) — 「dsv4灰度版 （ds自己建模） csgo 死斗模式+爆破」
+- [`osBL1bs6`](https://opncd.ai/share/osBL1bs6) — 「dsv4灰度--（不搜素材纯自己建模）1轮出+1轮修bug的超高质量gta」
+- [`fhiiqugc`](https://opncd.ai/share/fhiiqugc) — 「核弹之作-疑似dsv4正式版灰度-我的世界/星际拓荒 曲率方块」
+- [`tyfvAfHW`](https://opncd.ai/share/tyfvAfHW) — 「谁敢质疑d老师的审美-疑似dsv4灰度之只用SVG图作我的世界」
+- [`ugOzF12y`](https://opncd.ai/share/ugOzF12y) — 「疑似dsv4灰度- 我的深空，在原提示词基础上加强美术提示词看看效果（没用联网）」
+- [`lORSRs65`](https://opncd.ai/share/lORSRs65) — 「疑似deepseek v4正式版灰度   戴森球x我的世界」
+- [`Zup93aAt`](https://opncd.ai/share/Zup93aAt) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
+- [`BZ0vhYjG`](https://opncd.ai/share/BZ0vhYjG) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
+- [`9LaxtOc0`](https://opncd.ai/share/9LaxtOc0) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
+- [`tpjlcjRJ`](https://opncd.ai/share/tpjlcjRJ) — 「疑似dsv4正式版灰度-我的世界X无人深空 相同提示词复刻三次」
+- [`yIYfsyuU`](https://opncd.ai/share/yIYfsyuU) — 「疑似dsv4灰度测试 赛车」
+- [`zK0IIfpe`](https://opncd.ai/share/zK0IIfpe) — 「疑似dsv4灰测    孢子」
+- [`fnOGJyIn`](https://opncd.ai/share/fnOGJyIn) — 「疑似deepseekv4正式版灰度   我的世界+无人深空（调小声音）」
+- [`gEcCEN3m`](https://opncd.ai/share/gEcCEN3m) — 「疑似deepseekv4正式版灰测-愤怒的小鸟」
+- [`7OeT0kL2`](https://opncd.ai/share/7OeT0kL2) — 「疑似deepseekv4正式版灰度测试 部落冲突」
+- [`UIM2P1Zt`](https://opncd.ai/share/UIM2P1Zt) — 「疑似deepseekv4正式版灰度 -第二款拳皇」
+- [`8GIBaNh4`](https://opncd.ai/share/8GIBaNh4) — 「疑似deepseekv4正式版灰度测试-拳皇」
+- [`x13ODD7j`](https://opncd.ai/share/x13ODD7j) — 「疑似deepseek v4正式版灰度-我的世界地狱末地地形测试（地形为一次出）」
+- [`HDbtzgWg`](https://opncd.ai/share/HDbtzgWg) — 「疑似deepseekv4正式版灰测-无人深空」
+- [`txGKtAYB`](https://opncd.ai/share/txGKtAYB) — 「疑似deepseek正式版灰测-雨中冒险2」
+- [`KpH2tBRe`](https://opncd.ai/share/KpH2tBRe) — 「疑似deepseek正式版 灰度-blender渲染城市」
+- [`6AWmBTvh`](https://opncd.ai/share/6AWmBTvh) — 「疑似deepseekv4灰度测试-恐怖走廊」
+- [`GumezW7g`](https://opncd.ai/share/GumezW7g) — 「疑似deepseekv4灰度-墨水塔防小游戏」
+- [`yc7EORJE`](https://opncd.ai/share/yc7EORJE) — 「疑似deepseek-v4正式版-恐怖迷宫-一句话生成」
+- [`5naO0bVN`](https://opncd.ai/share/5naO0bVN) — 「疑似deepseek正式版：我的世界生存模式制作」
 
-### Delight-linger (7 条)
+</details>
 
-- [https://opncd.ai/share/ysiqtqQq](https://opncd.ai/share/ysiqtqQq) — 「完美复刻-传送门游戏【dsv4正式版】」
-- [https://opncd.ai/share/Uljn1XPt](https://opncd.ai/share/Uljn1XPt) — 「deepseek正式版一句话生成安卓视频剪辑软件，并实操剪辑和导出视频」
-- [https://opncd.ai/share/G8zdONkc](https://opncd.ai/share/G8zdONkc) — 「deepseek正式版-三国志+都市live(提示词来自网友)」
-- [https://opncd.ai/share/whvZdmHv](https://opncd.ai/share/whvZdmHv) — 「deepseek正式版-三国志+都市live(提示词来自网友)」
-- [https://opncd.ai/share/7LTaViWX](https://opncd.ai/share/7LTaViWX) — 「Deepseekv4正式版-坎巴拉太空计划+我的世界---实操登录月球（硬着陆）3轮对话」
-- [https://opncd.ai/share/4mkZ7ciu](https://opncd.ai/share/4mkZ7ciu) — 「Deepseek正式版灰度 木筏求生+我的世界（我的木筏）」
-- [https://opncd.ai/share/zV6Rvj7A](https://opncd.ai/share/zV6Rvj7A) — 「Deepseek正式版灰度 木筏求生+我的世界（我的木筏）」
+<details><summary><b>Delight-linger</b> (7 条)</summary>
 
-### LikrFG (6 条)
+- [`ysiqtqQq`](https://opncd.ai/share/ysiqtqQq) — 「完美复刻-传送门游戏【dsv4正式版】」
+- [`Uljn1XPt`](https://opncd.ai/share/Uljn1XPt) — 「deepseek正式版一句话生成安卓视频剪辑软件，并实操剪辑和导出视频」
+- [`G8zdONkc`](https://opncd.ai/share/G8zdONkc) — 「deepseek正式版-三国志+都市live(提示词来自网友)」
+- [`whvZdmHv`](https://opncd.ai/share/whvZdmHv) — 「deepseek正式版-三国志+都市live(提示词来自网友)」
+- [`7LTaViWX`](https://opncd.ai/share/7LTaViWX) — 「Deepseekv4正式版-坎巴拉太空计划+我的世界---实操登录月球（硬着陆）3轮对话」
+- [`4mkZ7ciu`](https://opncd.ai/share/4mkZ7ciu) — 「Deepseek正式版灰度 木筏求生+我的世界（我的木筏）」
+- [`zV6Rvj7A`](https://opncd.ai/share/zV6Rvj7A) — 「Deepseek正式版灰度 木筏求生+我的世界（我的木筏）」
 
-- [https://opncd.ai/share/LH2AZUkJ](https://opncd.ai/share/LH2AZUkJ) — 「DeepSeek v4 正式版将会很强」
-- [https://opncd.ai/share/5MEgjF59](https://opncd.ai/share/5MEgjF59) — 「疑似 deepseek v4 正式版模型测试」
-- [https://opncd.ai/share/TS7WEOCp](https://opncd.ai/share/TS7WEOCp) — 「疑似 deepseek v4 正式版模型测试」
-- [https://opncd.ai/share/FbdwXgJZ](https://opncd.ai/share/FbdwXgJZ) — 「疑似 deepseek v4 正式版模型测试」
-- [https://opncd.ai/share/5G7aC4GS](https://opncd.ai/share/5G7aC4GS) — 「疑似 deepseek v4 正式版模型测试」
-- [https://opncd.ai/share/TLZxVOMK](https://opncd.ai/share/TLZxVOMK) — 「疑似 deepseek v4 正式版模型测试」
+</details>
 
-### 小小小名不是小明 (5 条)
+<details><summary><b>LikrFG</b> (6 条)</summary>
 
-- [https://opncd.ai/share/jHpl4a2H](https://opncd.ai/share/jHpl4a2H) — 「DeepSeek V4 正式版，帮我生成一首电子音乐【基于strudel.cc代码生成的音乐三首】」
-- [https://opncd.ai/share/4ezc4hLV](https://opncd.ai/share/4ezc4hLV) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
-- [https://opncd.ai/share/Kieu5sv4](https://opncd.ai/share/Kieu5sv4) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
-- [https://opncd.ai/share/dAy1qAWq](https://opncd.ai/share/dAy1qAWq) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
-- [https://opncd.ai/share/hYax12Iw](https://opncd.ai/share/hYax12Iw) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
+- [`LH2AZUkJ`](https://opncd.ai/share/LH2AZUkJ) — 「DeepSeek v4 正式版将会很强」
+- [`5MEgjF59`](https://opncd.ai/share/5MEgjF59) — 「疑似 deepseek v4 正式版模型测试」
+- [`TS7WEOCp`](https://opncd.ai/share/TS7WEOCp) — 「疑似 deepseek v4 正式版模型测试」
+- [`FbdwXgJZ`](https://opncd.ai/share/FbdwXgJZ) — 「疑似 deepseek v4 正式版模型测试」
+- [`5G7aC4GS`](https://opncd.ai/share/5G7aC4GS) — 「疑似 deepseek v4 正式版模型测试」
+- [`TLZxVOMK`](https://opncd.ai/share/TLZxVOMK) — 「疑似 deepseek v4 正式版模型测试」
 
-### 戏场上的老将军 (3 条)
+</details>
 
-- [https://opncd.ai/share/b5MxPvzP](https://opncd.ai/share/b5MxPvzP) — 「deepseekv4正式版一段提示词生成黑洞」
-- [https://opncd.ai/share/Pybm06QA](https://opncd.ai/share/Pybm06QA) — 「deepseekv4正式版 超视距8192格MC」
-- [https://opncd.ai/share/CxSMU5C5](https://opncd.ai/share/CxSMU5C5) — 「deepseekv4正式版 超视距8192格MC」
+<details><summary><b>小小小名不是小明</b> (5 条)</summary>
 
-### 黑韬 (3 条)
+- [`jHpl4a2H`](https://opncd.ai/share/jHpl4a2H) — 「DeepSeek V4 正式版，帮我生成一首电子音乐【基于strudel.cc代码生成的音乐三首】」
+- [`4ezc4hLV`](https://opncd.ai/share/4ezc4hLV) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
+- [`Kieu5sv4`](https://opncd.ai/share/Kieu5sv4) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
+- [`dAy1qAWq`](https://opncd.ai/share/dAy1qAWq) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
+- [`hYax12Iw`](https://opncd.ai/share/hYax12Iw) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
 
-- [https://opncd.ai/share/Mvfs0rED](https://opncd.ai/share/Mvfs0rED) — 「DeepseekV4正式版手搓的歌剧《卡门》动画」
-- [https://opncd.ai/share/QKMEiIOS](https://opncd.ai/share/QKMEiIOS) — 「Deepseek V4正式版自编自导的幽灵诡计！」
-- [https://opncd.ai/share/VWXNvxEm](https://opncd.ai/share/VWXNvxEm) — 「DeepseekV4正式版生成的逆转裁判！」
+</details>
 
-### 冬眠の松鼠_ (3 条)
+<details><summary><b>戏场上的老将军</b> (3 条)</summary>
 
-- [https://opncd.ai/share/EYJa8Tle](https://opncd.ai/share/EYJa8Tle) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
-- [https://opncd.ai/share/XGCzXWBj](https://opncd.ai/share/XGCzXWBj) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
-- [https://opncd.ai/share/o8R56xdE](https://opncd.ai/share/o8R56xdE) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
+- [`b5MxPvzP`](https://opncd.ai/share/b5MxPvzP) — 「deepseekv4正式版一段提示词生成黑洞」
+- [`Pybm06QA`](https://opncd.ai/share/Pybm06QA) — 「deepseekv4正式版 超视距8192格MC」
+- [`CxSMU5C5`](https://opncd.ai/share/CxSMU5C5) — 「deepseekv4正式版 超视距8192格MC」
 
-### 星光与雪 (2 条)
+</details>
 
-- [https://opncd.ai/share/9ucTvNUw](https://opncd.ai/share/9ucTvNUw) — 「DeepSeek v4正式版一句话设计生成减速器」
-- [https://opncd.ai/share/FUljsPS9](https://opncd.ai/share/FUljsPS9) — 「DeepSeek v4正式版多轮对话复刻《王国·两位君主》」
+<details><summary><b>黑韬</b> (3 条)</summary>
 
-### 飯綱九龍 (2 条)
+- [`Mvfs0rED`](https://opncd.ai/share/Mvfs0rED) — 「DeepseekV4正式版手搓的歌剧《卡门》动画」
+- [`QKMEiIOS`](https://opncd.ai/share/QKMEiIOS) — 「Deepseek V4正式版自编自导的幽灵诡计！」
+- [`VWXNvxEm`](https://opncd.ai/share/VWXNvxEm) — 「DeepseekV4正式版生成的逆转裁判！」
 
-- [https://opncd.ai/share/x18q57WQ](https://opncd.ai/share/x18q57WQ) — 「基于Deepseekv4正式版灰测的原神启动——二维方块大世界」
-- [https://opncd.ai/share/olnENMEC](https://opncd.ai/share/olnENMEC) — 「【东方】Deepseek-v4正式版（疑似）灰度一次生成 - 东 方 智 械 录」
+</details>
 
-### s就是这样s (2 条)
+<details><summary><b>冬眠の松鼠_</b> (3 条)</summary>
 
-- [https://opncd.ai/share/vWCHfqpP](https://opncd.ai/share/vWCHfqpP) — 「疑似DS V4正式版灰度，被这效果吓哭，这是我看过《我的世界》+《无人深空》融合的最好的一个版本」
-- [https://opncd.ai/share/zDqW9H1H](https://opncd.ai/share/zDqW9H1H) — 「疑似高维空间碎片，Deepseek正式版灰度，一句话生成《地平线6》」
+- [`EYJa8Tle`](https://opncd.ai/share/EYJa8Tle) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
+- [`XGCzXWBj`](https://opncd.ai/share/XGCzXWBj) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
+- [`o8R56xdE`](https://opncd.ai/share/o8R56xdE) — 「DeepSeek V4正式版一句话生成《后室》和恐怖游戏」
 
-### 不爱亲 (1 条)
+</details>
 
-- [https://opncd.ai/share/ESKMNRt4](https://opncd.ai/share/ESKMNRt4) — 「疑似deepseekV4灰度正式版，一句话生成的mc光影包」
+<details><summary><b>星光与雪</b> (2 条)</summary>
 
-### cacl2_lhg (1 条)
+- [`9ucTvNUw`](https://opncd.ai/share/9ucTvNUw) — 「DeepSeek v4正式版一句话设计生成减速器」
+- [`FUljsPS9`](https://opncd.ai/share/FUljsPS9) — 「DeepSeek v4正式版多轮对话复刻《王国·两位君主》」
 
-- [https://opncd.ai/share/A236FHlb](https://opncd.ai/share/A236FHlb) — 「DeepSeek V4 正式版灰度测试制作的我的世界版马车(含多种不同赛道)」
+</details>
 
-### Aki_2519 (1 条)
+<details><summary><b>飯綱九龍</b> (2 条)</summary>
 
-- [https://opncd.ai/share/2legyGFv](https://opncd.ai/share/2legyGFv) — 「[疑似Deepseek v4正式版]类Teardown游戏生成」
+- [`x18q57WQ`](https://opncd.ai/share/x18q57WQ) — 「基于Deepseekv4正式版灰测的原神启动——二维方块大世界」
+- [`olnENMEC`](https://opncd.ai/share/olnENMEC) — 「【东方】Deepseek-v4正式版（疑似）灰度一次生成 - 东 方 智 械 录」
 
-### 风味光猫 (1 条)
+</details>
 
-- [https://opncd.ai/share/xqMmYVxy](https://opncd.ai/share/xqMmYVxy) — 「［东方project］DeepSeek疑似灰测与预览版一句话生成弹幕游戏对比」
+<details><summary><b>s就是这样s</b> (2 条)</summary>
 
-### 飞越麦当劳 (1 条)
+- [`vWCHfqpP`](https://opncd.ai/share/vWCHfqpP) — 「疑似DS V4正式版灰度，被这效果吓哭，这是我看过《我的世界》+《无人深空》融合的最好的一个版本」
+- [`zDqW9H1H`](https://opncd.ai/share/zDqW9H1H) — 「疑似高维空间碎片，Deepseek正式版灰度，一句话生成《地平线6》」
 
-- [https://opncd.ai/share/ynexRiyf](https://opncd.ai/share/ynexRiyf) — 「deepseek v4正式版灰测，生成恐怖游戏」
+</details>
 
-### Augenstern_-__- (1 条)
+<details><summary><b>不爱亲</b> (1 条)</summary>
 
-- [https://opncd.ai/share/argynxSr](https://opncd.ai/share/argynxSr) — 「dsv4灰度正式版-修正前两期以及展示骑马与砍杀」
+- [`ESKMNRt4`](https://opncd.ai/share/ESKMNRt4) — 「疑似deepseekV4灰度正式版，一句话生成的mc光影包」
 
-### 北宸Polariss (1 条)
+</details>
 
-- [https://opncd.ai/share/eu7TNWyn](https://opncd.ai/share/eu7TNWyn) — 「【deepseekv4正式版】制作我的深空（我的世界融合无人深空）」
+<details><summary><b>cacl2_lhg</b> (1 条)</summary>
+
+- [`A236FHlb`](https://opncd.ai/share/A236FHlb) — 「DeepSeek V4 正式版灰度测试制作的我的世界版马车(含多种不同赛道)」
+
+</details>
+
+<details><summary><b>Aki_2519</b> (1 条)</summary>
+
+- [`2legyGFv`](https://opncd.ai/share/2legyGFv) — 「[疑似Deepseek v4正式版]类Teardown游戏生成」
+
+</details>
+
+<details><summary><b>风味光猫</b> (1 条)</summary>
+
+- [`xqMmYVxy`](https://opncd.ai/share/xqMmYVxy) — 「［东方project］DeepSeek疑似灰测与预览版一句话生成弹幕游戏对比」
+
+</details>
+
+<details><summary><b>飞越麦当劳</b> (1 条)</summary>
+
+- [`ynexRiyf`](https://opncd.ai/share/ynexRiyf) — 「deepseek v4正式版灰测，生成恐怖游戏」
+
+</details>
+
+<details><summary><b>Augenstern_-__-</b> (1 条)</summary>
+
+- [`argynxSr`](https://opncd.ai/share/argynxSr) — 「dsv4灰度正式版-修正前两期以及展示骑马与砍杀」
+
+</details>
+
+<details><summary><b>北宸Polariss</b> (1 条)</summary>
+
+- [`eu7TNWyn`](https://opncd.ai/share/eu7TNWyn) — 「【deepseekv4正式版】制作我的深空（我的世界融合无人深空）」
+
+</details>
 
 ---
 
@@ -436,97 +463,137 @@ xychart-beta horizontal
 
 共 **32** 个（覆盖 167 个视频中的 31 个）：
 
-### 小小小名不是小明 (3 条)
+<details><summary><b>小小小名不是小明</b> (3 条)</summary>
 
-- [https://wwbol.lanzout.com/iryJC3xa9v2j](https://wwbol.lanzout.com/iryJC3xa9v2j) — 「DeepSeek V4 正式版，帮我生成一首电子音乐【基于strudel.cc代码生成的音乐三首】」
-- [https://wwbol.lanzout.com/iOeUy3x62s4h](https://wwbol.lanzout.com/iOeUy3x62s4h) — 「有V8！DS v4正式版游戏两则【马里奥 和 赛车】快速更新第四期，纯玩嗨了分享成果」
-- [https://wwbol.lanzout.com/iuLmG3wvb2af](https://wwbol.lanzout.com/iuLmG3wvb2af) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
+- [`wwbol.lanzout.com/iryJC3xa9v2j`](https://wwbol.lanzout.com/iryJC3xa9v2j) — 「DeepSeek V4 正式版，帮我生成一首电子音乐【基于strudel.cc代码生成的音乐三首】」
+- [`wwbol.lanzout.com/iOeUy3x62s4h`](https://wwbol.lanzout.com/iOeUy3x62s4h) — 「有V8！DS v4正式版游戏两则【马里奥 和 赛车】快速更新第四期，纯玩嗨了分享成果」
+- [`wwbol.lanzout.com/iuLmG3wvb2af`](https://wwbol.lanzout.com/iuLmG3wvb2af) — 「测试第二期！DeepSeek V4正式版全方面深度测试 附带kimiK3」
 
-### PotnQ (3 条)
+</details>
 
-- [https://wwbvw.lanzouv.com/b009i6yu7g](https://wwbvw.lanzouv.com/b009i6yu7g) — 「DSV4灰测一款游戏迭代了几百次有多恐怖？」
-- [https://pan.quark.cn/s/3a52f8c7aa2d?pwd=5rEY](https://pan.quark.cn/s/3a52f8c7aa2d?pwd=5rEY) — 「DSV4正式版灰度无人深空超级伪无缝登陆」
-- [https://wwbvw.lanzouv.com/iIqhb3wr8qvi](https://wwbvw.lanzouv.com/iIqhb3wr8qvi) — 「疑似Deepseekv4正式版灰测异星工场+我的世界+无人深空[已具备一定可玩性]」
+<details><summary><b>PotnQ</b> (3 条)</summary>
 
-### 梦回0 (3 条)
+- [`wwbvw.lanzouv.com/b009i6yu7g`](https://wwbvw.lanzouv.com/b009i6yu7g) — 「DSV4灰测一款游戏迭代了几百次有多恐怖？」
+- [`pan.quark.cn/s/3a52f8c7aa2d`](https://pan.quark.cn/s/3a52f8c7aa2d?pwd=5rEY) — 「DSV4正式版灰度无人深空超级伪无缝登陆」
+- [`wwbvw.lanzouv.com/iIqhb3wr8qvi`](https://wwbvw.lanzouv.com/iIqhb3wr8qvi) — 「疑似Deepseekv4正式版灰测异星工场+我的世界+无人深空[已具备一定可玩性]」
 
-- [https://pan.baidu.com/s/1fEK0pe6Iq1ar9e0JVMUzjw](https://pan.baidu.com/s/1fEK0pe6Iq1ar9e0JVMUzjw) — 「dsv4正式版还原《星空Starfield》1000颗星球可无缝起降，陶德你的梦想deepseek帮你实现了！」
-- [https://pan.baidu.com/s/1A2ECtHWfLrTamXSO8mvKjg](https://pan.baidu.com/s/1A2ECtHWfLrTamXSO8mvKjg) — 「deepseek v4 正式版生成只狼版网页游戏」
-- [https://pan.baidu.com/s/1YXUj40LccoKOHwb2SR0WSQ](https://pan.baidu.com/s/1YXUj40LccoKOHwb2SR0WSQ) — 「王者荣耀融合和平精英，来看看deepseek v4正式版的脑洞吧！」
+</details>
 
-### 炽热的钢铁 (2 条)
+<details><summary><b>梦回0</b> (3 条)</summary>
 
-- [https://h0t5tee1.lanzouu.com/ixssu3x8jfxc](https://h0t5tee1.lanzouu.com/ixssu3x8jfxc) — 「ds正式版坠机前，我用它做的所有游戏」
-- [https://h0t5tee1.lanzouu.com/b0188h9uej](https://h0t5tee1.lanzouu.com/b0188h9uej) — 「疑似灰度到了deepseek-v4-pro正式版！只用一句话让大肥鱼手搓了5首电音！」
+- [`pan.baidu.com/s/1fEK0pe6Iq1ar9...`](https://pan.baidu.com/s/1fEK0pe6Iq1ar9e0JVMUzjw) — 「dsv4正式版还原《星空Starfield》1000颗星球可无缝起降，陶德你的梦想deepseek帮你实现了！」
+- [`pan.baidu.com/s/1A2ECtHWfLrTam...`](https://pan.baidu.com/s/1A2ECtHWfLrTamXSO8mvKjg) — 「deepseek v4 正式版生成只狼版网页游戏」
+- [`pan.baidu.com/s/1YXUj40LccoKOH...`](https://pan.baidu.com/s/1YXUj40LccoKOHwb2SR0WSQ) — 「王者荣耀融合和平精英，来看看deepseek v4正式版的脑洞吧！」
 
-### bili_3493108501187431 (2 条)
+</details>
 
-- [https://pan.baidu.com/s/1QH8aM0_7-Fz6nXrogSx8gQ?pwd=8z78](https://pan.baidu.com/s/1QH8aM0_7-Fz6nXrogSx8gQ?pwd=8z78) — 「deepseekv4正式版恶魔轮盘（2/3d）（存货）」
-- [https://pan.baidu.com/s/1vtPeqqBM8qpCN7GO3rXM4A?pwd=rcw6](https://pan.baidu.com/s/1vtPeqqBM8qpCN7GO3rXM4A?pwd=rcw6) — 「deepseekv4正式版生成的战争雷霆优化版」
+<details><summary><b>炽热的钢铁</b> (2 条)</summary>
 
-### 添星_tianxing (2 条)
+- [`h0t5tee1.lanzouu.com/ixssu3x8jfxc`](https://h0t5tee1.lanzouu.com/ixssu3x8jfxc) — 「ds正式版坠机前，我用它做的所有游戏」
+- [`h0t5tee1.lanzouu.com/b0188h9uej`](https://h0t5tee1.lanzouu.com/b0188h9uej) — 「疑似灰度到了deepseek-v4-pro正式版！只用一句话让大肥鱼手搓了5首电音！」
 
-- [https://pan.baidu.com/s/1aF-Auhba6IUrTCBpHpgukw?pwd=6666](https://pan.baidu.com/s/1aF-Auhba6IUrTCBpHpgukw?pwd=6666) — 「deepseek正式版，4块钱做的小游戏」
-- [https://pan.baidu.com/s/1ymbT-dYs9xZQ21-nw_m7cQ?pwd=7777](https://pan.baidu.com/s/1ymbT-dYs9xZQ21-nw_m7cQ?pwd=7777) — 「deepseek正式版，4块钱做的小游戏」
+</details>
 
-### 离梦aajjkk (2 条)
+<details><summary><b>bili_3493108501187431</b> (2 条)</summary>
 
-- [https://wwbpj.lanzouw.com/iNDdd3x6v04d](https://wwbpj.lanzouw.com/iNDdd3x6v04d) — 「DeepSeekv4pro正式版一句话生成4000小球测试，完美无bug（max模式），附带性能测试。」
-- [https://wwbpj.lanzouw.com/ib4p23x6up1e](https://wwbpj.lanzouw.com/ib4p23x6up1e) — 「DeepSeekv4pro正式版一句话生成4000小球测试，完美无bug（max模式），附带性能测试。」
+- [`pan.baidu.com/s/1QH8aM0_7-Fz6n...`](https://pan.baidu.com/s/1QH8aM0_7-Fz6nXrogSx8gQ?pwd=8z78) — 「deepseekv4正式版恶魔轮盘（2/3d）（存货）」
+- [`pan.baidu.com/s/1vtPeqqBM8qpCN...`](https://pan.baidu.com/s/1vtPeqqBM8qpCN7GO3rXM4A?pwd=rcw6) — 「deepseekv4正式版生成的战争雷霆优化版」
 
-### 黑韬 (2 条)
+</details>
 
-- [https://pan.baidu.com/s/11WRO9-4DzoMUGyUvDhdyTg?pwd=r8ak](https://pan.baidu.com/s/11WRO9-4DzoMUGyUvDhdyTg?pwd=r8ak) — 「DeepseekV4正式版手搓的歌剧《卡门》动画」
-- [https://pan.baidu.com/s/1xbaedowmkhwL2XeOwISnhg?pwd=4h96](https://pan.baidu.com/s/1xbaedowmkhwL2XeOwISnhg?pwd=4h96) — 「DeepseekV4正式版生成的逆转裁判！」
+<details><summary><b>添星_tianxing</b> (2 条)</summary>
 
-### s就是这样s (2 条)
+- [`pan.baidu.com/s/1aF-Auhba6IUrT...`](https://pan.baidu.com/s/1aF-Auhba6IUrTCBpHpgukw?pwd=6666) — 「deepseek正式版，4块钱做的小游戏」
+- [`pan.baidu.com/s/1ymbT-dYs9xZQ2...`](https://pan.baidu.com/s/1ymbT-dYs9xZQ21-nw_m7cQ?pwd=7777) — 「deepseek正式版，4块钱做的小游戏」
 
-- [https://github.com/cct124/voxel-horizon-demo](https://github.com/cct124/voxel-horizon-demo) — 「疑似DS V4正式版灰度，被这效果吓哭，这是我看过《我的世界》+《无人深空》融合的最好的一个版本」
-- [https://github.com/cct124/HORIZON6_DEMO](https://github.com/cct124/HORIZON6_DEMO) — 「疑似高维空间碎片，Deepseek正式版灰度，一句话生成《地平线6》」
+</details>
 
-### 不爱亲 (1 条)
+<details><summary><b>离梦aajjkk</b> (2 条)</summary>
 
-- [https://pan.baidu.com/s/1dKYgyQ5Z6CSJMT85Apia3w?pwd=g92s](https://pan.baidu.com/s/1dKYgyQ5Z6CSJMT85Apia3w?pwd=g92s) — 「疑似deepseekV4灰度正式版，一句话生成的mc光影包」
+- [`wwbpj.lanzouw.com/iNDdd3x6v04d`](https://wwbpj.lanzouw.com/iNDdd3x6v04d) — 「DeepSeekv4pro正式版一句话生成4000小球测试，完美无bug（max模式），附带性能测试。」
+- [`wwbpj.lanzouw.com/ib4p23x6up1e`](https://wwbpj.lanzouw.com/ib4p23x6up1e) — 「DeepSeekv4pro正式版一句话生成4000小球测试，完美无bug（max模式），附带性能测试。」
 
-### 星光与雪 (1 条)
+</details>
 
-- [https://pan.quark.cn/s/af82a69b303a?pwd=2Ywq](https://pan.quark.cn/s/af82a69b303a?pwd=2Ywq) — 「DeepSeek v4正式版一句话设计生成减速器」
+<details><summary><b>黑韬</b> (2 条)</summary>
 
-### 戏场上的老将军 (1 条)
+- [`pan.baidu.com/s/11WRO9-4DzoMUG...`](https://pan.baidu.com/s/11WRO9-4DzoMUGyUvDhdyTg?pwd=r8ak) — 「DeepseekV4正式版手搓的歌剧《卡门》动画」
+- [`pan.baidu.com/s/1xbaedowmkhwL2...`](https://pan.baidu.com/s/1xbaedowmkhwL2XeOwISnhg?pwd=4h96) — 「DeepseekV4正式版生成的逆转裁判！」
 
-- [https://pan.baidu.com/s/133-_KhOEihoiVPHyKXhT2Q](https://pan.baidu.com/s/133-_KhOEihoiVPHyKXhT2Q) — 「deepseekv4正式版 超视距8192格MC」
+</details>
 
-### 伊甸的亚托莉 (1 条)
+<details><summary><b>s就是这样s</b> (2 条)</summary>
 
-- [https://pan.baidu.com/s/1SH-FQgtzezDk0umll4vEqQ?pwd=x57w](https://pan.baidu.com/s/1SH-FQgtzezDk0umll4vEqQ?pwd=x57w) — 「【疑似deepseekv4正式版】ai里的贝多芬   多种音乐生成测试」
+- [`github.com/cct124/voxel-hor...`](https://github.com/cct124/voxel-horizon-demo) — 「疑似DS V4正式版灰度，被这效果吓哭，这是我看过《我的世界》+《无人深空》融合的最好的一个版本」
+- [`github.com/cct124/HORIZON6_...`](https://github.com/cct124/HORIZON6_DEMO) — 「疑似高维空间碎片，Deepseek正式版灰度，一句话生成《地平线6》」
 
-### 风味光猫 (1 条)
+</details>
 
-- [https://pan.quark.cn/s/03f0985c4de8](https://pan.quark.cn/s/03f0985c4de8) — 「［东方project］DeepSeek疑似灰测与预览版一句话生成弹幕游戏对比」
+<details><summary><b>不爱亲</b> (1 条)</summary>
 
-### 爱尔奎德的死徒 (1 条)
+- [`pan.baidu.com/s/1dKYgyQ5Z6CSJM...`](https://pan.baidu.com/s/1dKYgyQ5Z6CSJMT85Apia3w?pwd=g92s) — 「疑似deepseekV4灰度正式版，一句话生成的mc光影包」
 
-- [https://github.com/ArboRithmDev/comfyui-arbo-mcp-hub](https://github.com/ArboRithmDev/comfyui-arbo-mcp-hub) — 「deepseek v4 正式版加本地部署文生图模型 3句话实现极限脱出同人续作」
+</details>
 
-### stupid_scout (1 条)
+<details><summary><b>星光与雪</b> (1 条)</summary>
 
-- [https://wwbcc.lanzouq.com/b00yb93ogj](https://wwbcc.lanzouq.com/b00yb93ogj) — 「DeepseekV4正式版生成的战地游戏（效果吊炸天了！！）」
+- [`pan.quark.cn/s/af82a69b303a`](https://pan.quark.cn/s/af82a69b303a?pwd=2Ywq) — 「DeepSeek v4正式版一句话设计生成减速器」
 
-### UPLUZ (1 条)
+</details>
 
-- [http://askhow.top/util/DeepSeekMonitor.zip](http://askhow.top/util/DeepSeekMonitor.zip) — 「【疑似DeepSeek正式版】一轮对话生成Windows性能监控桌面浮窗」
+<details><summary><b>戏场上的老将军</b> (1 条)</summary>
 
-### Delight-linger (1 条)
+- [`pan.baidu.com/s/133-_KhOEihoiV...`](https://pan.baidu.com/s/133-_KhOEihoiVPHyKXhT2Q) — 「deepseekv4正式版 超视距8192格MC」
 
-- [https://github.com/myYangyunfan/makerwhale](https://github.com/myYangyunfan/makerwhale) — 「Deepseekv4正式版-坎巴拉太空计划+我的世界---实操登录月球（硬着陆）3轮对话」
+</details>
 
-### kdzzzds (1 条)
+<details><summary><b>伊甸的亚托莉</b> (1 条)</summary>
 
-- [https://pan.baidu.com/s/1u9byiOoHNda1a9KhwFS-BA?pwd=1234](https://pan.baidu.com/s/1u9byiOoHNda1a9KhwFS-BA?pwd=1234) — 「疑似deepseekv4正式版灰度   我的世界+无人深空（调小声音）」
+- [`pan.baidu.com/s/1SH-FQgtzezDk0...`](https://pan.baidu.com/s/1SH-FQgtzezDk0umll4vEqQ?pwd=x57w) — 「【疑似deepseekv4正式版】ai里的贝多芬   多种音乐生成测试」
 
-### 回力之文明 (1 条)
+</details>
 
-- [https://github.com/wenmingzhi111/small-games-with-deepseek-v4-formal](https://github.com/wenmingzhi111/small-games-with-deepseek-v4-formal) — 「疑似高维空间碎片：DeepSeek V4正式版？流出，fable5同款小游戏直出测试」
+<details><summary><b>风味光猫</b> (1 条)</summary>
+
+- [`pan.quark.cn/s/03f0985c4de8`](https://pan.quark.cn/s/03f0985c4de8) — 「［东方project］DeepSeek疑似灰测与预览版一句话生成弹幕游戏对比」
+
+</details>
+
+<details><summary><b>爱尔奎德的死徒</b> (1 条)</summary>
+
+- [`github.com/ArboRithmDev/com...`](https://github.com/ArboRithmDev/comfyui-arbo-mcp-hub) — 「deepseek v4 正式版加本地部署文生图模型 3句话实现极限脱出同人续作」
+
+</details>
+
+<details><summary><b>stupid_scout</b> (1 条)</summary>
+
+- [`wwbcc.lanzouq.com/b00yb93ogj`](https://wwbcc.lanzouq.com/b00yb93ogj) — 「DeepseekV4正式版生成的战地游戏（效果吊炸天了！！）」
+
+</details>
+
+<details><summary><b>UPLUZ</b> (1 条)</summary>
+
+- [`askhow.top/util/DeepSeekMon...`](http://askhow.top/util/DeepSeekMonitor.zip) — 「【疑似DeepSeek正式版】一轮对话生成Windows性能监控桌面浮窗」
+
+</details>
+
+<details><summary><b>Delight-linger</b> (1 条)</summary>
+
+- [`github.com/myYangyunfan/mak...`](https://github.com/myYangyunfan/makerwhale) — 「Deepseekv4正式版-坎巴拉太空计划+我的世界---实操登录月球（硬着陆）3轮对话」
+
+</details>
+
+<details><summary><b>kdzzzds</b> (1 条)</summary>
+
+- [`pan.baidu.com/s/1u9byiOoHNda1a...`](https://pan.baidu.com/s/1u9byiOoHNda1a9KhwFS-BA?pwd=1234) — 「疑似deepseekv4正式版灰度   我的世界+无人深空（调小声音）」
+
+</details>
+
+<details><summary><b>回力之文明</b> (1 条)</summary>
+
+- [`github.com/wenmingzhi111/sm...`](https://github.com/wenmingzhi111/small-games-with-deepseek-v4-formal) — 「疑似高维空间碎片：DeepSeek V4正式版？流出，fable5同款小游戏直出测试」
+
+</details>
 
 ---
 
