@@ -212,7 +212,7 @@ def format_readme(videos):
     lines.append("")
 
     lines.append("| # | UP主 | 视频数 | 共享链接 | 下载链接 |")
-    lines.append("|---|------|--------|----------|----------|")
+    lines.append("|:---:|:---:|:---:|:---:|:---:|")
 
     medals = ['🥇', '🥈', '🥉']
     for i, (mid, info) in enumerate(sorted_ups):
@@ -233,7 +233,7 @@ def format_readme(videos):
     lines.append(f"<details><summary>展开查看全部 {len(videos)} 个视频</summary>")
     lines.append("")
     lines.append("| # | 日期 | UP主 | 标题 |")
-    lines.append("|---|------|------|------|")
+    lines.append("|:---:|:---:|:---:|:---|")
 
     for i, v in enumerate(videos, 1):
         ts = v.get('pub_time_ts', 0)

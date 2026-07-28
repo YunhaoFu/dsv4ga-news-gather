@@ -62,7 +62,7 @@ xychart-beta horizontal
 ```
 
 | # | UP主 | 视频数 | 共享链接 | 下载链接 |
-|---|------|--------|----------|----------|
+|:---:|:---:|:---:|:---:|:---:|
 | 🥇 | [kdzzzds](https://space.bilibili.com/323637465) | 24 | 22🔗 | 1📦 |
 | 🥈 | [UPLUZ](https://space.bilibili.com/4926822) | 16 | - | 1📦 |
 | 🥉 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | 11 | 5🔗 | - |
@@ -122,7 +122,7 @@ xychart-beta horizontal
 <details><summary>展开查看全部 167 个视频</summary>
 
 | # | 日期 | UP主 | 标题 |
-|---|------|------|------|
+|:---:|:---:|:---:|:---|
 | 1 | 07-28 11:51 | [LikrFG](https://space.bilibili.com/505727661) | [🔗 DeepSeek v4 正式版将会很强](https://www.bilibili.com/video/BV1MD3Y6qEuv) |
 | 2 | 07-22 19:18 | [小小小名不是小明](https://space.bilibili.com/316052822) | [「DSv4GA」我把DeepSeek做到悬挂演示网页做成了动态壁纸！！](https://www.bilibili.com/video/BV13Sgk6KExE) |
 | 3 | 07-20 14:24 | [炽热的钢铁](https://space.bilibili.com/687935502) | [📦 ds正式版坠机前，我用它做的所有游戏](https://www.bilibili.com/video/BV1VqK16TECJ) |
