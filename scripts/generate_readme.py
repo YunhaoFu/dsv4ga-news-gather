@@ -169,6 +169,8 @@ def format_readme(videos):
     lines.append("")
     # 横排紧凑表格：每行 8 个日期，避免 16 行竖排太长
     sorted_dates = sorted(date_count.keys())
+    lines.append('<div align="center">')
+    lines.append("")
     for i in range(0, len(sorted_dates), 8):
         chunk = sorted_dates[i:i+8]
         lines.append("| " + " | ".join(chunk) + " |")
@@ -176,6 +178,8 @@ def format_readme(videos):
         lines.append("| " + " | ".join(f"**{date_count[d]}**" for d in chunk) + " |")
         if i + 8 < len(sorted_dates):
             lines.append("")
+    lines.append("")
+    lines.append("</div>")
     lines.append("")
     lines.append("---")
     lines.append("")
@@ -211,6 +215,8 @@ def format_readme(videos):
     lines.append(format_up_bar_chart(chart_data))
     lines.append("")
 
+    lines.append('<div align="center">')
+    lines.append("")
     lines.append("| # | UP主 | 视频数 | 共享链接 | 下载链接 |")
     lines.append("|:---:|:---:|:---:|:---:|:---:|")
 
@@ -222,6 +228,8 @@ def format_readme(videos):
         lines.append(f"| {rank} | [{info['name']}](https://space.bilibili.com/{mid}) | {info['count']} | {share_str} | {dl_str} |")
 
     lines.append("")
+    lines.append("</div>")
+    lines.append("")
     lines.append("---")
     lines.append("")
 
@@ -231,6 +239,8 @@ def format_readme(videos):
     lines.append("> 🔗 = 含共享对话链接  📦 = 含下载链接")
     lines.append("")
     lines.append(f"<details><summary>展开查看全部 {len(videos)} 个视频</summary>")
+    lines.append("")
+    lines.append('<div align="center">')
     lines.append("")
     lines.append("| # | 日期 | UP主 | 标题 |")
     lines.append("|:---:|:---:|:---:|:---|")
@@ -258,6 +268,8 @@ def format_readme(videos):
 
         lines.append(f"| {i} | {date_str} | [{up_name}](https://space.bilibili.com/{up_mid}) | [{prefix}{title}](https://www.bilibili.com/video/{bvid}) |")
 
+    lines.append("")
+    lines.append("</div>")
     lines.append("")
     lines.append("</details>")
     lines.append("")

@@ -29,6 +29,8 @@ xychart-beta
     bar [3, 1, 7, 1, 1, 4, 10, 9, 12, 32, 26, 37, 19, 3, 1, 1]
 ```
 
+<div align="center">
+
 | 07-07 | 07-08 | 07-09 | 07-10 | 07-11 | 07-12 | 07-13 | 07-14 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **3** | **1** | **7** | **1** | **1** | **4** | **10** | **9** |
@@ -36,6 +38,8 @@ xychart-beta
 | 07-15 | 07-16 | 07-17 | 07-18 | 07-19 | 07-20 | 07-22 | 07-28 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **12** | **32** | **26** | **37** | **19** | **3** | **1** | **1** |
+
+</div>
 
 ---
 
@@ -60,6 +64,8 @@ xychart-beta horizontal
     y-axis "视频数" 0 --> 30
     bar [24, 16, 11, 8, 8, 7, 5, 5, 5, 4, 4, 4, 4, 3, 3]
 ```
+
+<div align="center">
 
 | # | UP主 | 视频数 | 共享链接 | 下载链接 |
 |:---:|:---:|:---:|:---:|:---:|
@@ -113,6 +119,8 @@ xychart-beta horizontal
 | 48 | [战术自娱](https://space.bilibili.com/491713675) | 1 | - | - |
 | 49 | [新鲜生萝卜](https://space.bilibili.com/513776916) | 1 | - | - |
 
+</div>
+
 ---
 
 ## 📹 完整视频列表 (按时间倒序)
@@ -120,6 +128,8 @@ xychart-beta horizontal
 > 🔗 = 含共享对话链接  📦 = 含下载链接
 
 <details><summary>展开查看全部 167 个视频</summary>
+
+<div align="center">
 
 | # | 日期 | UP主 | 标题 |
 |:---:|:---:|:---:|:---|
@@ -290,6 +300,8 @@ xychart-beta horizontal
 | 165 | 07-07 22:47 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | [🔗 DeepSeek V4正式版一句话生成CSGO（生成记录透明）](https://www.bilibili.com/video/BV1t6Mh6RErw) |
 | 166 | 07-07 20:55 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | [🔗 DeepSeek V4正式版 再次测试《我的世界》](https://www.bilibili.com/video/BV1cgMb6BEEq) |
 | 167 | 07-07 01:09 | [冬眠の松鼠_](https://space.bilibili.com/3546711534341091) | [DeepSeek V4正式版生成的《我的世界》](https://www.bilibili.com/video/BV1ERTR6zECb) |
+
+</div>
 
 </details>
 
